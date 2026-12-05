@@ -135,6 +135,15 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
     setSaved(current => ({ ...current, outreach: current.outreach.map(item => item.id === id ? { ...item, ...changes } : item) }));
   }
 
+  function regenerate(item: Outreach) {
+    if (!window.confirm("Replace the subject and message with a new draft from your reviewed background?")) return;
+    void task("Writing draft", async () => {
+      const { draft } = await api<{ draft: Draft }>("generate", { id: item.id, facts: saved.facts });
+      update(item.id, { draft });
+      setNotice("Draft updated from your current background.");
+    });
+  }
+
   function send(item: Outreach) {
     void task(smtp ? "Sending to test inbox" : "Logging dry run", async () => {
       const result = await api<{ at: string; mode: string }>("test-send", { subject: item.draft.subject, body: item.draft.body, token });
@@ -250,6 +259,7 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
             {smtp && <label className="control">SMTP test token<input autoComplete="off" type="password" value={token} onChange={event => setToken(event.target.value)}/></label>}
             <div className="card-actions">
               <button className="secondary" disabled={!!busy} onClick={() => go(3)}>Open tracker <ArrowRight size={16}/></button>
+              {showFacts && <button className="link" disabled={!!busy} onClick={() => regenerate(active)}>Regenerate draft</button>}
               {activeMatch && <button className="link" disabled={!!busy} onClick={() => { setProfile(activeMatch); setMx(undefined); }}>View profile</button>}
               <button className="primary" disabled={!!busy || !active.draft.subject.trim() || !active.draft.body.trim() || smtp && !token} onClick={() => send(active)}><Send size={17}/>{busy || "Send test"}</button>
             </div>
