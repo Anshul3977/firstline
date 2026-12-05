@@ -13,7 +13,7 @@ function defaultFollow() { const date = new Date(); date.setDate(date.getDate() 
 const initials = (name: string) => name.split(" ").slice(0, 2).map(word => word[0]).join("");
 const blank = { name: "", city: "", college: "", interests: "", roles: "" };
 type Mx = { domain: string; mx: string; candidates: string[]; confidence: string; status: string };
-type Saved = { facts: Facts; confirmed: boolean; outreach: Outreach[] };
+type Saved = { facts: Facts; reviewed?: boolean; confirmed: boolean; outreach: Outreach[] };
 const initial: Saved = { facts: emptyFacts, confirmed: false, outreach: [] };
 
 async function api<T>(path: string, input: FormData | object): Promise<T> {
@@ -37,7 +37,6 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
   const [text, setText] = useState("");
   const [answers, setAnswers] = useState(blank);
   const [file, setFile] = useState<File>();
-  const [preview, setPreview] = useState(false);
   const [factInputs, setFactInputs] = useState<Partial<{ [Key in keyof Facts]: string }>>({});
   const [matches, setMatches] = useState<Match[]>([]);
   const [selected, setSelected] = useState("");
@@ -58,7 +57,6 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
     try { const raw = localStorage.getItem(storageKey); if (raw) previous = JSON.parse(raw); } catch {}
     if (previous?.facts && Array.isArray(previous.outreach)) {
       setSaved(previous);
-      setPreview(previous.confirmed);
     }
     setReady(true);
   }, []);
@@ -75,7 +73,7 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
 
   const active = saved.outreach.find(item => item.id === selected) ?? saved.outreach[0];
   const filtered = matches.filter(({ company }) => Object.entries(filters).every(([key, val]) => !val || (company[key as keyof typeof filters] ?? "Undisclosed") === val));
-  const showFacts = preview || saved.confirmed;
+  const showFacts = saved.reviewed ?? (saved.confirmed || Object.values(saved.facts).some(value => value.length > 0));
   const activeMatch = matches.find(match => match.id === active?.id);
 
   async function task(label: string, action: () => Promise<void>) {
@@ -107,8 +105,8 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
       form.set("text", text);
       if (file) form.set("file", file);
       const { facts } = await api<{ facts: Facts }>("parse", form);
-      setSaved(current => ({ ...current, facts, confirmed: false }));
-      setMatches([]); setPreview(true); setFactInputs({});
+      setSaved(current => ({ ...current, facts, reviewed: true, confirmed: false }));
+      setMatches([]); setFactInputs({});
       setNotice("Background read. Review the fields before finding people.");
     });
   }
@@ -117,8 +115,8 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
     const { text, ...answers } = sample;
     setText(text); setAnswers(answers); setFile(undefined);
     if (upload.current) upload.current.value = "";
-    setSaved(current => ({ ...current, facts: extract(text, answers), confirmed: false }));
-    setMatches([]); setPreview(true); setFactInputs({}); setFailure(""); setNotice("Fictional sample loaded. Review the facts, then find people.");
+    setSaved(current => ({ ...current, facts: extract(text, answers), reviewed: true, confirmed: false }));
+    setMatches([]); setFactInputs({}); setFailure(""); setNotice("Fictional sample loaded. Review the facts, then find people.");
   }
 
   function openDraft(match: Match) {
@@ -207,6 +205,7 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
                 <div className="fact-fields">{fields.map(([key, label]) => <label className="control" key={key}>{label}<input disabled={!!busy} value={factInputs[key] ?? [saved.facts[key]].flat().join(", ")} maxLength={1500} onChange={event => {
                   const value = event.target.value;
                   setFactInputs(current => ({ ...current, [key]: value }));
+                  setMatches([]);
                   setSaved(current => ({ ...current, confirmed: false, facts: { ...current.facts, [key]: Array.isArray(current.facts[key]) ? split(value) : value } }));
                   setMatches([]);
                 }}/></label>)}</div>
