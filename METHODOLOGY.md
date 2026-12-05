@@ -16,7 +16,7 @@ An SMTP recipient check asks a mail server if it will accept a recipient before 
 
 I count each signal once. Shared college is worth 40, a shared past employer 30, skill overlap 15, same city 8, shared topic 5 and a linked public jobs page 2. An employer or college connection is a stronger opening than a location or job-board signal. I use exact normalized comparisons, including a few city aliases, and show the values and sources. Jobs pages get a small weight because they can go stale and may not have a role for a new grad.
 
-I write the draft from at most two overlaps, with a neutral introduction when there are none. A college or employer claim must be present in both records. A topic or skill claim uses the user’s fact and the company’s published product scope. The recipient’s name, company, user’s role preference and signature come from their respective fields. The editor preserves the evidence used for the generated version. I expect the user to check any claims they add.
+I lead with one grounded reason for reaching out. A college, past organization, skill or product interest takes precedence over city and jobs-page details. With no usable signal, I use a general introduction. I keep the subject short and ask for a brief chat or a reply by email. A college or employer claim must be present in both records. A topic or skill claim uses the user’s fact and the company’s published product scope. The recipient’s name, company, user’s role preference and signature come from their respective fields. The editor preserves the evidence used for the generated version and lets the user explicitly regenerate from the current profile. I expect the user to check any claims they add.
 
 ## Tools and AI used
 

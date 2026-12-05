@@ -47,34 +47,33 @@ export function rank(facts: Facts, startups: Startup[]): Match[] {
       if (values.length) signals.push({ label, points, values, source, line: wording?.(values[0]) });
     }
     const intersect = (left: string[], right: string[]) => left.filter(value => right.some(other => same(value) === same(other)));
-    add("Shared college", weights.college, intersect(facts.college, person.college), person.source, x => `I noticed we both studied at ${x}.`);
-    add("Shared employer", weights.company, intersect(facts.companies, person.companies), person.source, x => `I noticed we both worked at ${x}.`);
-    add("Skill overlap", weights.skills, intersect(facts.skills, company.topics), company.source, x => `My background includes ${x}, which caught my attention in ${company.name}’s work.`);
-    add("Same city", weights.city, intersect([facts.city], [company.city]), company.locationSource ?? company.source, x => `I saw ${company.name} is based in ${x} and have a connection to the city too.`);
-    add("Shared topic", weights.interests, intersect(facts.interests, [...company.topics, company.sector]), company.source, x => `I’m interested in ${x} and saw that it’s part of ${company.name}’s work.`);
-    add("Public jobs", weights.hiring, company.hiring ? ["Public job listing"] : [], company.hiring ?? company.source);
+    add("Shared college", weights.college, intersect(facts.college, person.college), person.source, x => `I studied at ${x} too, so I thought I’d reach out.`);
+    add("Shared employer", weights.company, intersect(facts.companies, person.companies), person.source, x => `I spent some time at ${x} too and wanted to get in touch.`);
+    add("Skill overlap", weights.skills, intersect(facts.skills, company.topics), company.source, x => `My background includes ${x}, so ${company.name}’s work in that area caught my eye.`);
+    add("Same city", weights.city, intersect([facts.city], [company.city]), company.locationSource ?? company.source, x => `I have ties to ${x} and saw that ${company.name} is based there, so I thought I’d reach out.`);
+    add("Shared topic", weights.interests, intersect(facts.interests, [...company.topics, company.sector]), company.source, x => `I’m interested in ${x}, which is what drew me to ${company.name}.`);
+    add("Public jobs", weights.hiring, company.hiring ? ["Public job listing"] : [], company.hiring ?? company.source, () => `I saw ${company.name} has a jobs page and thought I’d reach out directly.`);
     return { id: `${company.id}:${index}`, company, person, signals, score: signals.reduce((sum, { points }) => sum + points, 0) };
   })).sort((a, b) => b.score - a.score || a.company.name.localeCompare(b.company.name) || a.person.name.localeCompare(b.person.name));
 }
 
-export function draftParts(facts: Facts, match: Match) {
-  const evidence = match.signals.filter(signal => signal.line).slice(0, 2);
-  const lines = evidence.flatMap(signal => signal.line ? [signal.line] : []);
-  const subject = `Quick introduction — ${match.company.name}`;
+function draftParts(facts: Facts, match: Match) {
+  const signals = match.signals.filter(signal => signal.line).sort((a, b) => b.points - a.points);
+  const strongest = signals.find(signal => signal.label !== "Same city" && signal.label !== "Public jobs") ?? signals[0];
+  const evidence = strongest ? [strongest] : [];
+  const opening = strongest?.line ?? `I wanted to reach out and learn a bit about the team at ${match.company.name}.`;
+  const subject = strongest?.label === "Shared college" ? "A quick hello" : `A question about ${match.company.name}`;
   const greeting = `Hi ${match.person.name.split(" ")[0]},`;
-  const ask = facts.roles[0]
-    ? `I'm exploring ${facts.roles[0]} opportunities. Would you be open to a brief chat about your team?`
-    : "Would you be open to a brief chat about your team and the work you're doing?";
+  const role = facts.roles[0]?.replace(/^[A-Z][a-z]+(?= engineering$)/, word => word.toLowerCase());
+  const intro = role ? `I’m looking for opportunities in ${role}.` : "";
   const signoff = "Thanks," + (facts.name ? "\n" + facts.name : "");
-  return { subject, greeting, ask, signoff, lines, evidence };
+  return { subject, greeting, opening, intro, signoff, evidence };
 }
 
-export function groundedDraft(facts: Facts, match: Match, order?: unknown, concise = false): Draft {
-  const { subject, greeting, ask, signoff, lines, evidence } = draftParts(facts, match);
-  const valid = Array.isArray(order) && order.length === lines.length && new Set(order).size === lines.length && order.every(i => Number.isInteger(i) && i >= 0 && i < lines.length);
-  const ordered = valid ? order.map(i => lines[i]) : lines;
-  const closing = concise && facts.roles[0]
-    ? `I’m looking for ${facts.roles[0]} opportunities. Could we talk briefly about your team?`
-    : ask;
-  return { subject, body: [greeting, ordered.join(" "), closing, signoff].filter(Boolean).join("\n\n"), evidence };
+export function groundedDraft(facts: Facts, match: Match, choice?: unknown): Draft {
+  const { subject, greeting, opening, intro, signoff, evidence } = draftParts(facts, match);
+  const ask = choice === 1
+    ? "Would you have 15 minutes to share what the team is working on and what you look for in someone joining? I’d be glad to hear over email if that’s easier."
+    : "If you have 15 minutes sometime, I’d love to hear what your team is working on and what you look for in someone joining. Happy to keep it to email if that’s easier.";
+  return { subject, body: [greeting, opening, [intro, ask].filter(Boolean).join(" "), signoff].join("\n\n"), evidence };
 }

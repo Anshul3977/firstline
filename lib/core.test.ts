@@ -31,11 +31,37 @@ describe("ranking and grounding", () => {
   });
   it("rejects free-form model output and uses only matched facts", () => {
     const match = matches[0];
-    const draft = groundedDraft(facts, match, ["We worked at Google", 0]);
-    expect(draft.body).toContain("both studied at BITS Pilani");
-    expect(draft.body).not.toMatch(/Google|HackerRank|hiring|guarantee/);
-    expect(draft.evidence.map(signal => signal.label)).toEqual(["Shared college", "Same city"]);
-    expect(groundedDraft(facts, match, [1, 0]).body).toContain("Bengaluru and have a connection to the city too. I noticed");
+    const draft = groundedDraft(facts, match, { body: "We worked at Google", choice: 1 });
+    expect(draft).toEqual(groundedDraft(facts, match));
+    expect(draft.body).toContain("I studied at BITS Pilani too");
+    expect(draft.body).not.toMatch(/Google|HackerRank|Bengaluru|hiring|guarantee/);
+    expect(draft.evidence.map(signal => signal.label)).toEqual(["Shared college"]);
+    const alternate = groundedDraft(facts, match, 1);
+    expect(alternate.body).not.toEqual(draft.body);
+    expect(alternate.body).toContain("I studied at BITS Pilani too");
+    expect(alternate.evidence).toEqual(draft.evidence);
+  });
+  it.each([
+    ["Shared employer", { companies: ["Example Labs"] }, "spent some time at Example Labs too"],
+    ["Skill overlap", { skills: ["APIs"] }, "My background includes APIs"],
+    ["Shared topic", { interests: ["developer tools"], city: "Bangalore" }, "I’m interested in developer tools"],
+    ["Same city", { city: "Bangalore" }, "saw that Example is based there"],
+    ["Public jobs", {}, "saw Example has a jobs page"],
+  ])("writes a grounded %s hook and a low-pressure ask", (label, profile, hook) => {
+    const startup = {
+      ...data[0], name: "Example", city: "Bengaluru", topics: ["APIs", "developer tools"], hiring: "https://example.org/jobs",
+      founders: [{ name: "Sam Rao", role: "Founder", college: [], companies: ["Example Labs"], source: "https://example.org/team" }],
+    };
+    const applicant = { ...emptyFacts, name: "Mira Deshmukh", roles: ["Backend engineering"], ...profile };
+    const draft = groundedDraft(applicant, rank(applicant, [startup])[0]);
+    expect(draft.body).toContain(hook);
+    expect(draft.evidence.map(signal => signal.label)).toEqual([label]);
+    expect(draft.body).toContain("Happy to keep it to email");
+    expect(draft.body).toContain("opportunities in backend engineering");
+    expect(draft.body).not.toMatch(/currently hiring|I live in|referred me/);
+    expect(draft.body.split(/\s+/).length).toBeGreaterThanOrEqual(55);
+    expect(draft.body.split(/\s+/).length).toBeLessThanOrEqual(100);
+    expect(draft.subject).toBe("A question about Example");
   });
   it("uses a neutral introduction in the absence of overlap", () => {
     const match = rank(emptyFacts, data).find(row => row.score === 0)!;

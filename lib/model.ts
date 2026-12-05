@@ -1,5 +1,5 @@
 import "server-only";
-import { draftParts, groundedDraft, present } from "./core";
+import { groundedDraft, present } from "./core";
 import type { Facts, Match } from "./types";
 
 async function model(instructions: string, data: unknown) {
@@ -37,9 +37,12 @@ export async function refineExtraction(text: string, baseline: Facts): Promise<F
 }
 
 export async function refineDraft(facts: Facts, match: Match) {
-  const { lines } = draftParts(facts, match);
-  if (!lines.length) return groundedDraft(facts, match);
-  const options = [groundedDraft(facts, match), groundedDraft(facts, match, lines.map((_, i) => lines.length - i - 1), true)];
-  const result = await model("Choose the clearest short email variant. Return {choice: 0} or {choice: 1}. Never rewrite or add text.", options.map(option => option.body));
+  const baseline = groundedDraft(facts, match);
+  if (!baseline.evidence.length) return baseline;
+  const options = [baseline, groundedDraft(facts, match, 1)];
+  const result = await model(
+    "Choose the variant that sounds most like a student writing a brief, personal note to a founder. Prefer plain wording, one grounded reason for reaching out and an easy, low-pressure ask. Every claim must stay tied to the supplied wording. Never invent, infer, rewrite or add anything. Return {choice: 0} or {choice: 1}.",
+    options.map(option => option.body),
+  );
   return options[result?.choice === 1 ? 1 : 0];
 }
