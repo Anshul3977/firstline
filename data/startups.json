@@ -74,7 +74,7 @@
         "source": "https://www.ycombinator.com/companies/lab0"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/lab0#jobs"
+    "hiring": "https://www.ycombinator.com/companies/lab0/jobs"
   },
   {
     "id": "cardboard",
@@ -115,7 +115,7 @@
         "source": "https://www.ycombinator.com/companies/cardboard"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/cardboard#jobs"
+    "hiring": "https://www.cardboard.ai/careers"
   },
   {
     "id": "ressl-ai",
@@ -296,7 +296,10 @@
         "source": "https://www.ycombinator.com/companies/optifye-ai"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/optifye-ai#jobs"
+    "hiring": "https://www.ycombinator.com/companies/optifye-ai/jobs",
+    "fundingStage": "Seed",
+    "funding": "Seed round disclosed in the company’s YC job posting",
+    "fundingSource": "https://www.ycombinator.com/companies/optifye-ai/jobs/NQxhJPr-founding-engineer-ai-ml"
   },
   {
     "id": "paasa",
@@ -412,7 +415,7 @@
         "source": "https://www.ycombinator.com/companies/surebright"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/surebright#jobs",
+    "hiring": "https://www.ycombinator.com/companies/surebright/jobs",
     "locationSource": "https://www.ycombinator.com/companies/location/india"
   },
   {
@@ -484,7 +487,7 @@
         "source": "https://www.ycombinator.com/companies/xpay"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/xpay#jobs"
+    "hiring": "https://www.ycombinator.com/companies/xpay/jobs"
   },
   {
     "id": "yenmo",
@@ -523,7 +526,10 @@
         ],
         "source": "https://www.ycombinator.com/companies/yenmo"
       }
-    ]
+    ],
+    "fundingStage": "Seed",
+    "funding": "$500K seed reported March 2024",
+    "fundingSource": "https://economictimes.indiatimes.com/tech/funding/fintech-startup-yenmo-secures-500000-in-funding-round-led-by-y-combinator/articleshow/108708045.cms"
   },
   {
     "id": "infinity",
@@ -564,7 +570,7 @@
         "source": "https://www.ycombinator.com/companies/infinity"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/infinity#jobs",
+    "hiring": "https://www.ycombinator.com/companies/infinity/jobs",
     "locationSource": "https://www.ycombinator.com/companies/location/india"
   },
   {
@@ -706,7 +712,10 @@
         "source": "https://www.ycombinator.com/companies/clueso"
       }
     ],
-    "locationSource": "https://www.ycombinator.com/companies/location/india"
+    "locationSource": "https://www.ycombinator.com/companies/location/india",
+    "fundingStage": "Series A",
+    "funding": "$10M Series A announced October 2026",
+    "fundingSource": "https://www.clueso.io/blog/series-a"
   },
   {
     "id": "shortloop",
@@ -745,7 +754,7 @@
         "source": "https://www.ycombinator.com/companies/shortloop"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/shortloop#jobs"
+    "hiring": "https://www.ycombinator.com/companies/shortloop/jobs"
   },
   {
     "id": "superkalam",
@@ -786,7 +795,10 @@
         "source": "https://www.ycombinator.com/companies/superkalam"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/superkalam#jobs"
+    "hiring": "https://www.ycombinator.com/companies/superkalam/jobs",
+    "fundingStage": "Seed",
+    "funding": "$1.95M seed reported May 2024",
+    "fundingSource": "https://www.vccircle.com/elevationaxilor-and-ycombinator-tap-into-three-tech-startups"
   },
   {
     "id": "retape",
@@ -950,7 +962,7 @@
         "source": "https://www.ycombinator.com/companies/primevault"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/primevault#jobs"
+    "hiring": "https://www.ycombinator.com/companies/primevault/jobs"
   },
   {
     "id": "algotest",
@@ -977,7 +989,7 @@
         "source": "https://www.ycombinator.com/companies/algotest"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/algotest#jobs"
+    "hiring": "https://www.ycombinator.com/companies/algotest/jobs"
   },
   {
     "id": "slidely-ai",
@@ -1156,8 +1168,11 @@
         "source": "https://www.ycombinator.com/companies/landeed"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/landeed#jobs",
-    "locationSource": "https://www.ycombinator.com/companies/location/india"
+    "hiring": "https://www.ycombinator.com/companies/landeed/jobs",
+    "locationSource": "https://www.ycombinator.com/companies/location/india",
+    "fundingStage": "Series X",
+    "funding": "$5M Series X reported January 2025",
+    "fundingSource": "https://www.landeed.com/newsroom"
   },
   {
     "id": "cone",
@@ -1305,7 +1320,10 @@
         "source": "https://www.ycombinator.com/companies/zepto"
       }
     ],
-    "locationSource": "https://www.ycombinator.com/companies/location/india"
+    "locationSource": "https://www.ycombinator.com/companies/location/india",
+    "fundingStage": "Pre-IPO",
+    "funding": "$450M pre-IPO financing reported October 2025",
+    "fundingSource": "https://economictimes.indiatimes.com/tech/startups/quick-commerce-startup-zeptos-valuation-hits-7-billion/articleshow/124604189.cms"
   },
   {
     "id": "waybill",
@@ -1385,7 +1403,7 @@
         "source": "https://www.ycombinator.com/companies/clickpe"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/clickpe#jobs"
+    "hiring": "https://www.ycombinator.com/companies/clickpe/jobs"
   },
   {
     "id": "gullak-money",
@@ -1465,7 +1483,7 @@
         "source": "https://www.ycombinator.com/companies/ramain"
       }
     ],
-    "hiring": "https://www.ycombinator.com/companies/ramain#jobs"
+    "hiring": "https://www.ycombinator.com/companies/ramain/jobs"
   },
   {
     "id": "coupl",
