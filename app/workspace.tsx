@@ -204,7 +204,7 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
               <div className="card-head"><div><Label>REVIEW YOUR FACTS</Label><h2>What we read</h2></div><span className="square"><ScanLine size={20}/></span></div>
               {showFacts ? <>
                 <p className="muted">Check these details before ranking founders. Use commas for lists.</p>
-                <div className="fact-fields">{fields.map(([key, label]) => <label className="control" key={key}>{label}<input value={factInputs[key] ?? [saved.facts[key]].flat().join(", ")} maxLength={1500} onChange={event => {
+                <div className="fact-fields">{fields.map(([key, label]) => <label className="control" key={key}>{label}<input disabled={!!busy} value={factInputs[key] ?? [saved.facts[key]].flat().join(", ")} maxLength={1500} onChange={event => {
                   const value = event.target.value;
                   setFactInputs(current => ({ ...current, [key]: value }));
                   setSaved(current => ({ ...current, confirmed: false, facts: { ...current.facts, [key]: Array.isArray(current.facts[key]) ? split(value) : value } }));
@@ -245,12 +245,12 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
           <section className="card compose">
             <div className="card-head"><div><Label>COMPOSE</Label><h2>{active.person}</h2><p className="muted">{active.company}</p></div><span className="square"><Send size={18}/></span></div>
             <div className="delivery"><FlaskConical size={17}/>{smtp ? "Delivering to the server’s configured test inbox only" : "Dry run · logs a test send without delivering an email"}</div>
-            <label className="control">Subject<input value={active.draft.subject} maxLength={250} onChange={event => update(active.id, { draft: { ...active.draft, subject: event.target.value } })}/></label>
-            <label className="control">Message<textarea aria-label="Message" rows={12} value={active.draft.body} maxLength={10000} onChange={event => update(active.id, { draft: { ...active.draft, body: event.target.value } })}/></label>
+            <label className="control">Subject<input disabled={!!busy} value={active.draft.subject} maxLength={250} onChange={event => update(active.id, { draft: { ...active.draft, subject: event.target.value } })}/></label>
+            <label className="control">Message<textarea disabled={!!busy} aria-label="Message" rows={12} value={active.draft.body} maxLength={10000} onChange={event => update(active.id, { draft: { ...active.draft, body: event.target.value } })}/></label>
             <details className="evidence" open><summary>Sources used in the generated draft</summary>{active.draft.evidence.length ? <ul>{active.draft.evidence.map(signal => <li key={signal.label}><a href={signal.source} target="_blank" rel="noreferrer">{signal.label}: {signal.values.join(", ")} <ArrowUpRight size={13}/></a></li>)}</ul> : <p>No overlaps found. The draft uses a general introduction.</p>}<p className="muted">Your edits are saved as written. Check any claims you add.</p></details>
             {smtp && <label className="control">SMTP test token<input autoComplete="off" type="password" value={token} onChange={event => setToken(event.target.value)}/></label>}
             <div className="card-actions">
-              <button className="secondary" onClick={() => go(3)}>Open tracker <ArrowRight size={16}/></button>
+              <button className="secondary" disabled={!!busy} onClick={() => go(3)}>Open tracker <ArrowRight size={16}/></button>
               {activeMatch && <button className="link" disabled={!!busy} onClick={() => { setProfile(activeMatch); setMx(undefined); }}>View profile</button>}
               <button className="primary" disabled={!!busy || !active.draft.subject.trim() || !active.draft.body.trim() || smtp && !token} onClick={() => send(active)}><Send size={17}/>{busy || "Send test"}</button>
             </div>
