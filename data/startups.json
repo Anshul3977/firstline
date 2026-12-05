@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "result",
+    "name": "Result",
+    "website": "https://result.dev",
+    "city": "Mumbai",
+    "stage": "YC Spring 2026",
+    "sector": "SaaS",
+    "description": "Tools for starting and operating an online business, including payments and marketing workflows.",
+    "why": "Connect payment events to business operations.",
+    "topics": [
+      "workflow automation",
+      "payments"
+    ],
+    "source": "https://www.ycombinator.com/companies/result",
+    "founders": [
+      {
+        "name": "Aaryan Kushwah",
+        "role": "Founder & CEO",
+        "college": [
+          "Georgia Tech"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/result"
+      },
+      {
+        "name": "Savio Martin",
+        "role": "Founder & CTO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/result"
+      }
+    ]
+  },
+  {
+    "id": "lab0",
+    "name": "Lab0",
+    "website": "https://lab0.ai",
+    "city": "Bengaluru",
+    "stage": "YC Spring 2026",
+    "sector": "AI",
+    "description": "Agent software for enterprise ERP implementations.",
+    "why": "Work on integrations and repeatable agent evaluations.",
+    "topics": [
+      "ERP",
+      "AI agents",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/lab0",
+    "founders": [
+      {
+        "name": "Onkar Borade",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Bombay"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/lab0"
+      },
+      {
+        "name": "Lakshya Gupta",
+        "role": "Founder & CTO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/lab0"
+      },
+      {
+        "name": "Sujay Srivastava",
+        "role": "Founder",
+        "college": [
+          "IIT Madras"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/lab0"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/lab0#jobs"
+  },
+  {
+    "id": "cardboard",
+    "name": "Cardboard",
+    "website": "https://cardboard.ai",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2026",
+    "sector": "AI",
+    "description": "AI video editing software that cuts and assembles existing footage.",
+    "why": "Explore browser performance and multimodal editing.",
+    "topics": [
+      "video editing",
+      "applied AI"
+    ],
+    "source": "https://www.ycombinator.com/companies/cardboard",
+    "founders": [
+      {
+        "name": "Saksham Aggarwal",
+        "role": "Founder & CEO",
+        "college": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Iterate AI",
+          "Flint"
+        ],
+        "source": "https://www.ycombinator.com/companies/cardboard"
+      },
+      {
+        "name": "Ishan Sharma",
+        "role": "Founder & CTO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "HackerRank"
+        ],
+        "source": "https://www.ycombinator.com/companies/cardboard"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/cardboard#jobs"
+  },
+  {
+    "id": "ressl-ai",
+    "name": "Ressl AI",
+    "website": "https://ressl.ai",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2026",
+    "sector": "AI",
+    "description": "A platform to train, benchmark and deploy agents for business workflows.",
+    "why": "Explore evaluation harnesses for autonomous workflows.",
+    "topics": [
+      "AI agents",
+      "model evaluation"
+    ],
+    "source": "https://www.ycombinator.com/companies/ressl-ai",
+    "founders": [
+      {
+        "name": "Arushi Gandhi",
+        "role": "Founder & CEO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Microsoft"
+        ],
+        "source": "https://www.ycombinator.com/companies/ressl-ai"
+      },
+      {
+        "name": "Abhishek E",
+        "role": "Founder & CTO",
+        "college": [
+          "IIT Bombay"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/ressl-ai"
+      }
+    ]
+  },
+  {
+    "id": "redapto",
+    "name": "Redapto",
+    "website": "https://www.redapto.com",
+    "city": "Bengaluru",
+    "stage": "YC Fall 2025",
+    "sector": "AI",
+    "description": "Coordinates operational workflows with specialized AI agents.",
+    "why": "Explore orchestration across systems that change in real time.",
+    "topics": [
+      "AI agents",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/redapto",
+    "founders": [
+      {
+        "name": "Anirudh Pupneja",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Coinbase"
+        ],
+        "source": "https://www.ycombinator.com/companies/redapto"
+      }
+    ]
+  },
+  {
+    "id": "bolna-ai",
+    "name": "Bolna AI",
+    "website": "https://bolna.ai",
+    "city": "Bengaluru",
+    "stage": "YC Fall 2025",
+    "sector": "AI",
+    "description": "Voice AI orchestration for businesses operating in India.",
+    "why": "Explore latency, routing and multilingual speech systems.",
+    "topics": [
+      "voice AI",
+      "APIs"
+    ],
+    "source": "https://www.ycombinator.com/companies/bolna-ai",
+    "founders": [
+      {
+        "name": "Maitreya Wagh",
+        "role": "Founder & CEO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/bolna-ai"
+      },
+      {
+        "name": "Prateek Sachan",
+        "role": "Founder & CTO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Zomato",
+          "Tata 1mg",
+          "BrowserStack",
+          "Atlassian"
+        ],
+        "source": "https://www.ycombinator.com/companies/bolna-ai"
+      }
+    ],
+    "fundingStage": "Seed",
+    "funding": "$6.3M seed announced January 2026",
+    "fundingSource": "https://www.bolna.ai/newsroom"
+  },
+  {
+    "id": "frekil",
+    "name": "Frekil",
+    "website": "https://www.frekil.com",
+    "city": "Bengaluru",
+    "stage": "YC Spring 2025",
+    "sector": "Health tech",
+    "description": "Connects clinical datasets and automates real-world evidence studies.",
+    "why": "Work on clinical data pipelines and reproducible analysis.",
+    "topics": [
+      "data pipelines",
+      "clinical data"
+    ],
+    "source": "https://www.ycombinator.com/companies/frekil",
+    "founders": [
+      {
+        "name": "Nikhil Tiwari",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Stripe",
+          "Amazon",
+          "Marsh McLennan"
+        ],
+        "source": "https://www.ycombinator.com/companies/frekil"
+      },
+      {
+        "name": "Shivesh Gupta",
+        "role": "Founder & CTO",
+        "college": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Sony"
+        ],
+        "source": "https://www.ycombinator.com/companies/frekil"
+      }
+    ]
+  },
+  {
+    "id": "optifye-ai",
+    "name": "Optifye.ai",
+    "website": "https://www.optifye.ai",
+    "city": "New Delhi",
+    "stage": "YC Winter 2025",
+    "sector": "Industrial tech",
+    "description": "Uses factory cameras to measure workflow adherence and throughput.",
+    "why": "Explore real-time inference on factory floors.",
+    "topics": [
+      "computer vision",
+      "manufacturing"
+    ],
+    "source": "https://www.ycombinator.com/companies/optifye-ai",
+    "founders": [
+      {
+        "name": "Vivaan Baid",
+        "role": "Founder & CEO",
+        "college": [
+          "Duke University"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/optifye-ai"
+      },
+      {
+        "name": "Kushal Mohta",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/optifye-ai"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/optifye-ai#jobs"
+  },
+  {
+    "id": "paasa",
+    "name": "Paasa",
+    "website": "https://paasa.com",
+    "city": "Gurugram",
+    "stage": "YC Summer 2024",
+    "sector": "Fintech",
+    "description": "Helps investors in India access international investments.",
+    "why": "Explore cross-border transaction and tax workflows.",
+    "topics": [
+      "investing",
+      "payments"
+    ],
+    "source": "https://www.ycombinator.com/companies/paasa",
+    "founders": [
+      {
+        "name": "Nitish Sahni",
+        "role": "Founder & CEO",
+        "college": [
+          "UC Berkeley"
+        ],
+        "companies": [
+          "SoFi"
+        ],
+        "source": "https://www.ycombinator.com/companies/paasa"
+      },
+      {
+        "name": "Sparsh Sharma",
+        "role": "Founder & CPO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/paasa"
+      }
+    ]
+  },
+  {
+    "id": "rowboat-labs",
+    "name": "Rowboat Labs",
+    "website": "https://www.rowboatlabs.com",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2024",
+    "sector": "AI",
+    "description": "An open-source desktop AI assistant with a local knowledge graph.",
+    "why": "Explore local-first retrieval and knowledge graphs.",
+    "topics": [
+      "open source",
+      "knowledge graphs",
+      "AI agents"
+    ],
+    "source": "https://www.ycombinator.com/companies/rowboat-labs",
+    "founders": [
+      {
+        "name": "Arjun Maheswaran",
+        "role": "Founder & CEO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Agara AI",
+          "Twitter"
+        ],
+        "source": "https://www.ycombinator.com/companies/rowboat-labs"
+      },
+      {
+        "name": "Ramnique Singh",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/rowboat-labs"
+      }
+    ]
+  },
+  {
+    "id": "surebright",
+    "name": "SureBright",
+    "website": "https://surebright.com",
+    "city": "New Delhi",
+    "stage": "YC Summer 2024",
+    "sector": "Fintech",
+    "description": "Lets merchants offer product warranties during checkout.",
+    "why": "Explore integration APIs and warranty pricing workflows.",
+    "topics": [
+      "insurance",
+      "e-commerce"
+    ],
+    "source": "https://www.ycombinator.com/companies/surebright",
+    "founders": [
+      {
+        "name": "Manish Chauhan",
+        "role": "Founder & CEO",
+        "college": [
+          "INSEAD",
+          "University of Waterloo"
+        ],
+        "companies": [
+          "Amazon",
+          "ApplyBoard"
+        ],
+        "source": "https://www.ycombinator.com/companies/surebright"
+      },
+      {
+        "name": "Sanket Munjal",
+        "role": "Founder & CTO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "PolicyBazaar",
+          "Philips",
+          "Samsung"
+        ],
+        "source": "https://www.ycombinator.com/companies/surebright"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/surebright#jobs",
+    "locationSource": "https://www.ycombinator.com/companies/location/india"
+  },
+  {
+    "id": "solari-ai",
+    "name": "Solari AI",
+    "website": "https://www.usesolari.ai",
+    "city": "Mumbai",
+    "stage": "YC Winter 2024",
+    "sector": "AI",
+    "description": "Provides ready-to-use agents for business teams.",
+    "why": "Explore how agents hand off repeated office tasks.",
+    "topics": [
+      "AI agents",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/solari-ai",
+    "founders": [
+      {
+        "name": "Sahil Sinha",
+        "role": "Founder & CEO",
+        "college": [
+          "Claremont McKenna College"
+        ],
+        "companies": [
+          "Intuit"
+        ],
+        "source": "https://www.ycombinator.com/companies/solari-ai"
+      }
+    ]
+  },
+  {
+    "id": "xpay",
+    "name": "xPay",
+    "website": "https://www.xpaycheckout.com",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2024",
+    "sector": "Fintech",
+    "description": "Cross-border checkout and billing software for SaaS businesses.",
+    "why": "Explore reliable reconciliation and event processing.",
+    "topics": [
+      "payments",
+      "billing",
+      "reconciliation"
+    ],
+    "source": "https://www.ycombinator.com/companies/xpay",
+    "founders": [
+      {
+        "name": "Aniket Gupta",
+        "role": "Founder & CEO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "DisruptX Labs",
+          "ingig"
+        ],
+        "source": "https://www.ycombinator.com/companies/xpay"
+      },
+      {
+        "name": "Rakshit Bansal",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Observe.AI",
+          "Flipkart"
+        ],
+        "source": "https://www.ycombinator.com/companies/xpay"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/xpay#jobs"
+  },
+  {
+    "id": "yenmo",
+    "name": "Yenmo",
+    "website": "https://yenmo.in",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2024",
+    "sector": "Fintech",
+    "description": "Offers loans against investments such as mutual funds and shares.",
+    "why": "Explore collateral and loan servicing workflows.",
+    "topics": [
+      "lending",
+      "investing"
+    ],
+    "source": "https://www.ycombinator.com/companies/yenmo",
+    "founders": [
+      {
+        "name": "Ashutosh Purohit",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Navi"
+        ],
+        "source": "https://www.ycombinator.com/companies/yenmo"
+      },
+      {
+        "name": "Aryan Agarwal",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "BrowserStack"
+        ],
+        "source": "https://www.ycombinator.com/companies/yenmo"
+      }
+    ]
+  },
+  {
+    "id": "infinity",
+    "name": "Infinity",
+    "website": "https://www.infinityapp.in",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2024",
+    "sector": "Fintech",
+    "description": "Banking and cross-border payments tools for businesses.",
+    "why": "Explore payment routing and movement-of-funds records.",
+    "topics": [
+      "payments",
+      "business banking"
+    ],
+    "source": "https://www.ycombinator.com/companies/infinity",
+    "founders": [
+      {
+        "name": "Sourav Choraria",
+        "role": "Founder & CEO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "ClinMD",
+          "Paytm Money"
+        ],
+        "source": "https://www.ycombinator.com/companies/infinity"
+      },
+      {
+        "name": "Sidharth Choraria",
+        "role": "Founder & CTO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Amazon"
+        ],
+        "source": "https://www.ycombinator.com/companies/infinity"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/infinity#jobs",
+    "locationSource": "https://www.ycombinator.com/companies/location/india"
+  },
+  {
+    "id": "heysol",
+    "name": "CORE",
+    "website": "https://getcore.me",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2023",
+    "sector": "Dev tools",
+    "description": "An open-source AI assistant that connects to the user's apps.",
+    "why": "Explore connector design and self-hosted agents.",
+    "topics": [
+      "developer tools",
+      "open source",
+      "AI agents"
+    ],
+    "source": "https://www.ycombinator.com/companies/heysol",
+    "founders": [
+      {
+        "name": "Manik Aggarwal",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Velocity"
+        ],
+        "source": "https://www.ycombinator.com/companies/heysol"
+      },
+      {
+        "name": "Manoj Koncha",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Velocity",
+          "Emtropy Labs"
+        ],
+        "source": "https://www.ycombinator.com/companies/heysol"
+      }
+    ]
+  },
+  {
+    "id": "superapi",
+    "name": "SuperAPI",
+    "website": "https://trysuperapi.com",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "Dev tools",
+    "description": "A programmable API gateway with caching.",
+    "why": "Explore caching strategy and API latency.",
+    "topics": [
+      "developer tools",
+      "APIs"
+    ],
+    "source": "https://www.ycombinator.com/companies/superapi",
+    "founders": [
+      {
+        "name": "Adithya Kavuluru",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/superapi"
+      }
+    ]
+  },
+  {
+    "id": "floworks",
+    "name": "Floworks",
+    "website": "https://floworks.ai",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "AI",
+    "description": "Builds AI assistants for sales and related workflows.",
+    "why": "Explore model function calling and tool orchestration.",
+    "topics": [
+      "AI agents",
+      "LLMs"
+    ],
+    "source": "https://www.ycombinator.com/companies/floworks",
+    "founders": [
+      {
+        "name": "Sarthak Shrivastava",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/floworks"
+      },
+      {
+        "name": "Sudipta Biswas",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/floworks"
+      }
+    ]
+  },
+  {
+    "id": "clueso",
+    "name": "Clueso",
+    "website": "https://clueso.io",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "SaaS",
+    "description": "Turns screen recordings into instructional videos and documentation.",
+    "why": "Explore media pipelines and AI-assisted documentation.",
+    "topics": [
+      "video editing",
+      "applied AI"
+    ],
+    "source": "https://www.ycombinator.com/companies/clueso",
+    "founders": [
+      {
+        "name": "Akash Anand",
+        "role": "Founder & CEO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/clueso"
+      },
+      {
+        "name": "Neel Balar",
+        "role": "Founder & CBO",
+        "college": [
+          "IIT Madras"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/clueso"
+      },
+      {
+        "name": "Prajwal Prakash",
+        "role": "Founder & CTO",
+        "college": [
+          "IIT Madras"
+        ],
+        "companies": [
+          "Adobe"
+        ],
+        "source": "https://www.ycombinator.com/companies/clueso"
+      }
+    ],
+    "locationSource": "https://www.ycombinator.com/companies/location/india"
+  },
+  {
+    "id": "shortloop",
+    "name": "ShortLoop",
+    "website": "https://shortloop.dev",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "AI",
+    "description": "Automates dealership phone workflows and integrates with dealership software.",
+    "why": "Explore telephony and scheduling integrations.",
+    "topics": [
+      "voice AI",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/shortloop",
+    "founders": [
+      {
+        "name": "Vishnu Vinjam",
+        "role": "Founder & CEO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/shortloop"
+      },
+      {
+        "name": "Sumit Mulchandani",
+        "role": "Founder & CTO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/shortloop"
+      },
+      {
+        "name": "Deepak Thakur",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/shortloop"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/shortloop#jobs"
+  },
+  {
+    "id": "superkalam",
+    "name": "SuperKalam",
+    "website": "https://superkalam.com",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "Edtech",
+    "description": "An AI study and test preparation tool.",
+    "why": "Explore feedback loops in AI-assisted learning.",
+    "topics": [
+      "applied AI",
+      "education"
+    ],
+    "source": "https://www.ycombinator.com/companies/superkalam",
+    "founders": [
+      {
+        "name": "Vimal Singh Rathore",
+        "role": "Founder & CEO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Coursavy",
+          "Unacademy"
+        ],
+        "source": "https://www.ycombinator.com/companies/superkalam"
+      },
+      {
+        "name": "Aseem Gupta",
+        "role": "Founder & CTO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Razorpay"
+        ],
+        "source": "https://www.ycombinator.com/companies/superkalam"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/superkalam#jobs"
+  },
+  {
+    "id": "retape",
+    "name": "Retape",
+    "website": "https://www.retape.ai",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "Fintech",
+    "description": "Uses AI agents to automate debt-settlement workflows.",
+    "why": "Explore stateful workflow automation in financial services.",
+    "topics": [
+      "AI agents",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/retape",
+    "founders": [
+      {
+        "name": "Sahil Singla",
+        "role": "Founder",
+        "college": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Apple",
+          "Salesforce"
+        ],
+        "source": "https://www.ycombinator.com/companies/retape"
+      },
+      {
+        "name": "Ankit Goyal",
+        "role": "Founder",
+        "college": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Quadeye"
+        ],
+        "source": "https://www.ycombinator.com/companies/retape"
+      },
+      {
+        "name": "Shubham Rana",
+        "role": "Founder",
+        "college": [
+          "IISc",
+          "IIM Kozhikode"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/retape"
+      }
+    ]
+  },
+  {
+    "id": "drdroid",
+    "name": "DrDroid",
+    "website": "https://drdroid.io",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2023",
+    "sector": "Dev tools",
+    "description": "Builds on-call triage tools and open-source runbook automation.",
+    "why": "Explore observability data and incident workflows.",
+    "topics": [
+      "developer tools",
+      "open source",
+      "data pipelines"
+    ],
+    "source": "https://www.ycombinator.com/companies/drdroid",
+    "founders": [
+      {
+        "name": "Siddarth Jain",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "Accel",
+          "Shadowfax"
+        ],
+        "source": "https://www.ycombinator.com/companies/drdroid"
+      },
+      {
+        "name": "Dipesh Mittal",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Shadowfax",
+          "Labstreet",
+          "PayPal"
+        ],
+        "source": "https://www.ycombinator.com/companies/drdroid"
+      }
+    ]
+  },
+  {
+    "id": "craze",
+    "name": "Craze",
+    "website": "https://www.craze.ai",
+    "city": "Mumbai",
+    "stage": "YC Summer 2022",
+    "sector": "AI",
+    "description": "A creative video workspace that combines models with a timeline editor.",
+    "why": "Explore model integrations and interactive media processing.",
+    "topics": [
+      "video editing",
+      "applied AI"
+    ],
+    "source": "https://www.ycombinator.com/companies/craze",
+    "founders": [
+      {
+        "name": "Kabir Nagral",
+        "role": "Founder & CEO",
+        "college": [
+          "Harvard University"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/craze"
+      },
+      {
+        "name": "Deepit Patil",
+        "role": "Founder & CTO",
+        "college": [
+          "IIT Delhi"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/craze"
+      }
+    ]
+  },
+  {
+    "id": "primevault",
+    "name": "PrimeVault",
+    "website": "https://www.primevault.com",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "Fintech",
+    "description": "Provides wallet and programmable treasury infrastructure for digital assets.",
+    "why": "Explore wallet architecture and transaction monitoring.",
+    "topics": [
+      "payments",
+      "infrastructure"
+    ],
+    "source": "https://www.ycombinator.com/companies/primevault",
+    "founders": [
+      {
+        "name": "Prashant Upadhyay",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/primevault"
+      },
+      {
+        "name": "Vivek Kumar",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Rippling"
+        ],
+        "source": "https://www.ycombinator.com/companies/primevault"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/primevault#jobs"
+  },
+  {
+    "id": "algotest",
+    "name": "AlgoTest",
+    "website": "https://algotest.in",
+    "city": "New Delhi",
+    "stage": "YC Summer 2022",
+    "sector": "Fintech",
+    "description": "Tools for designing, testing and executing options strategies.",
+    "why": "Explore simulation and low-latency trading data pipelines.",
+    "topics": [
+      "algorithmic trading",
+      "investing"
+    ],
+    "source": "https://www.ycombinator.com/companies/algotest",
+    "founders": [
+      {
+        "name": "Raghav Malik",
+        "role": "Founder & CEO",
+        "college": [
+          "Columbia University"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/algotest"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/algotest#jobs"
+  },
+  {
+    "id": "slidely-ai",
+    "name": "Slidely AI",
+    "website": "https://slidely.ai",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "SaaS",
+    "description": "AI-assisted editing that works inside PowerPoint.",
+    "why": "Explore structured document generation and validation.",
+    "topics": [
+      "applied AI",
+      "document generation"
+    ],
+    "source": "https://www.ycombinator.com/companies/slidely-ai",
+    "founders": [
+      {
+        "name": "Apoorve Singhal",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/slidely-ai"
+      },
+      {
+        "name": "Nikhil Shah",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/slidely-ai"
+      }
+    ]
+  },
+  {
+    "id": "raven",
+    "name": "Raven",
+    "website": "https://startraven.com",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "Industrial tech",
+    "description": "Provides AI assistants for workflows in manufacturing plants.",
+    "why": "Explore integrating plant data into operational assistants.",
+    "topics": [
+      "AI agents",
+      "manufacturing"
+    ],
+    "source": "https://www.ycombinator.com/companies/raven",
+    "founders": [
+      {
+        "name": "Priyansh Srivastava",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/raven"
+      },
+      {
+        "name": "Sriyansh Srivastava",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/raven"
+      }
+    ]
+  },
+  {
+    "id": "maya-labs",
+    "name": "Maya Labs",
+    "website": "https://mayalabs.io",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "AI",
+    "description": "Researches ways for systems to program themselves to perform tasks.",
+    "why": "Explore task execution and agent reliability.",
+    "topics": [
+      "AI agents",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/maya-labs",
+    "founders": [
+      {
+        "name": "Sibesh Kar",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/maya-labs"
+      },
+      {
+        "name": "Shubham Mishra",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Ford Mobility India",
+          "Hyperloop India"
+        ],
+        "source": "https://www.ycombinator.com/companies/maya-labs"
+      }
+    ]
+  },
+  {
+    "id": "compup",
+    "name": "CompUp",
+    "website": "https://www.compup.io",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "SaaS",
+    "description": "An API-driven compensation benchmarking platform.",
+    "why": "Explore data normalization and benchmarking APIs.",
+    "topics": [
+      "APIs",
+      "compensation analytics"
+    ],
+    "source": "https://www.ycombinator.com/companies/compup",
+    "founders": [
+      {
+        "name": "Anurag Dixit",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/compup"
+      },
+      {
+        "name": "Ramesh Konatham",
+        "role": "Founder",
+        "college": [
+          "IIT Kanpur"
+        ],
+        "companies": [
+          "IBM"
+        ],
+        "source": "https://www.ycombinator.com/companies/compup"
+      },
+      {
+        "name": "Anshul Mishra",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/compup"
+      }
+    ]
+  },
+  {
+    "id": "landeed",
+    "name": "Landeed",
+    "website": "https://www.landeed.com",
+    "city": "Hyderabad",
+    "stage": "YC Summer 2022",
+    "sector": "Proptech",
+    "description": "Provides property records and due diligence infrastructure in India.",
+    "why": "Explore extraction and search across fragmented property datasets.",
+    "topics": [
+      "document processing",
+      "data pipelines"
+    ],
+    "source": "https://www.ycombinator.com/companies/landeed",
+    "founders": [
+      {
+        "name": "Sanjay Mandava",
+        "role": "Founder & CEO",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "GoLorry",
+          "Knight Vinke"
+        ],
+        "source": "https://www.ycombinator.com/companies/landeed"
+      },
+      {
+        "name": "J Richards",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/landeed"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/landeed#jobs",
+    "locationSource": "https://www.ycombinator.com/companies/location/india"
+  },
+  {
+    "id": "cone",
+    "name": "Cone",
+    "website": "https://www.getcone.io",
+    "city": "Hyderabad",
+    "stage": "YC Summer 2022",
+    "sector": "SaaS",
+    "description": "Combines billing, proposals and tasks for accounting practices.",
+    "why": "Explore workflow and billing integrations for professional services.",
+    "topics": [
+      "workflow automation",
+      "billing"
+    ],
+    "source": "https://www.ycombinator.com/companies/cone",
+    "founders": [
+      {
+        "name": "Jahangir Mohammed",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Joveo"
+        ],
+        "source": "https://www.ycombinator.com/companies/cone"
+      },
+      {
+        "name": "Bharath Kumar Reddy",
+        "role": "Founder",
+        "college": [
+          "IIT Madras"
+        ],
+        "companies": [
+          "Rialtic",
+          "adaptive.team"
+        ],
+        "source": "https://www.ycombinator.com/companies/cone"
+      }
+    ]
+  },
+  {
+    "id": "peoplebox",
+    "name": "Peoplebox.ai",
+    "website": "https://www.peoplebox.ai",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "SaaS",
+    "description": "Offers recruiting and performance-management software with AI-assisted screening.",
+    "why": "Explore structured recruiting data and workflow design.",
+    "topics": [
+      "applied AI",
+      "recruiting"
+    ],
+    "source": "https://www.ycombinator.com/companies/peoplebox",
+    "founders": [
+      {
+        "name": "Abhinav Chugh",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Delhi",
+          "UCD Smurfit Business School"
+        ],
+        "companies": [
+          "VideoCrisp",
+          "Waybiz"
+        ],
+        "source": "https://www.ycombinator.com/companies/peoplebox"
+      },
+      {
+        "name": "Alagu M",
+        "role": "Founder",
+        "college": [
+          "NIT Trichy"
+        ],
+        "companies": [
+          "Askmile",
+          "Markupwand",
+          "Practo"
+        ],
+        "source": "https://www.ycombinator.com/companies/peoplebox"
+      }
+    ]
+  },
+  {
+    "id": "flux-auto",
+    "name": "Flux Auto",
+    "website": "https://fluxauto.ai",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2021",
+    "sector": "Industrial tech",
+    "description": "Automates material movement with existing warehouse vehicle fleets.",
+    "why": "Explore fleet coordination and real-world robotics.",
+    "topics": [
+      "robotics",
+      "manufacturing"
+    ],
+    "source": "https://www.ycombinator.com/companies/flux-auto",
+    "founders": [
+      {
+        "name": "Pranav Manpuria",
+        "role": "Founder & CEO",
+        "college": [
+          "Illinois Institute of Technology"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/flux-auto"
+      },
+      {
+        "name": "Abhishek Gupta",
+        "role": "Founder & COO",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/flux-auto"
+      }
+    ]
+  },
+  {
+    "id": "zepto",
+    "name": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "city": "Mumbai",
+    "stage": "YC Winter 2021",
+    "sector": "Commerce",
+    "description": "Runs rapid grocery delivery through a network of local warehouses.",
+    "why": "Explore inventory, logistics and demand forecasting at scale.",
+    "topics": [
+      "logistics",
+      "inventory"
+    ],
+    "source": "https://www.ycombinator.com/companies/zepto",
+    "founders": [
+      {
+        "name": "Aadit Palicha",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/zepto"
+      },
+      {
+        "name": "Kaivalya Vohra",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/zepto"
+      }
+    ],
+    "locationSource": "https://www.ycombinator.com/companies/location/india"
+  },
+  {
+    "id": "waybill",
+    "name": "Waybill",
+    "website": "https://www.waybill.to",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2026",
+    "sector": "SaaS",
+    "description": "Builds AI-assisted procurement and inventory tools for deep-tech teams.",
+    "why": "Explore supply-chain data and applied workflow automation.",
+    "topics": [
+      "AI agents",
+      "inventory",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/waybill",
+    "founders": [
+      {
+        "name": "Rishi Laddha",
+        "role": "Founder & CEO",
+        "college": [
+          "Plaksha University"
+        ],
+        "companies": [
+          "LAT Aerospace",
+          "INDmoney"
+        ],
+        "source": "https://www.ycombinator.com/companies/waybill"
+      },
+      {
+        "name": "Tushar Goyal",
+        "role": "Founder & CTO",
+        "college": [
+          "Plaksha University"
+        ],
+        "companies": [
+          "WareIQ"
+        ],
+        "source": "https://www.ycombinator.com/companies/waybill"
+      }
+    ],
+    "locationSource": "https://www.ycombinator.com/companies/location/india"
+  },
+  {
+    "id": "clickpe",
+    "name": "ClickPe",
+    "website": "https://clickpe.ai",
+    "city": "Surat",
+    "stage": "YC Winter 2023",
+    "sector": "Fintech",
+    "description": "Builds lending and repayment tools for small businesses.",
+    "why": "Explore payment scheduling and lending workflows.",
+    "topics": [
+      "payments",
+      "lending"
+    ],
+    "source": "https://www.ycombinator.com/companies/clickpe",
+    "founders": [
+      {
+        "name": "Shashwat Shrikhande",
+        "role": "Founder",
+        "college": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/clickpe"
+      },
+      {
+        "name": "Saurabh Gupta",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "FinBox"
+        ],
+        "source": "https://www.ycombinator.com/companies/clickpe"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/clickpe#jobs"
+  },
+  {
+    "id": "gullak-money",
+    "name": "Gullak Money",
+    "website": "https://gullak.money",
+    "city": "Bengaluru",
+    "stage": "YC Summer 2022",
+    "sector": "Fintech",
+    "description": "Automates saving and investment in digital gold.",
+    "why": "Explore scheduled payments and transaction reliability.",
+    "topics": [
+      "payments",
+      "investing"
+    ],
+    "source": "https://www.ycombinator.com/companies/gullak-money",
+    "founders": [
+      {
+        "name": "Naimisha Rao",
+        "role": "Founder",
+        "college": [
+          ""
+        ],
+        "companies": [
+          "Twin Health"
+        ],
+        "source": "https://www.ycombinator.com/companies/gullak-money"
+      },
+      {
+        "name": "Dilip Jain",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/gullak-money"
+      },
+      {
+        "name": "Manthan Shah",
+        "role": "Founder",
+        "college": [],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/gullak-money"
+      }
+    ]
+  },
+  {
+    "id": "ramain",
+    "name": "RamAIn",
+    "website": "https://ramain.ai",
+    "city": "Bengaluru",
+    "stage": "YC Winter 2026",
+    "sector": "AI",
+    "description": "Automates business tasks in desktop and web applications.",
+    "why": "Explore reliable computer-use agents across legacy tools.",
+    "topics": [
+      "AI agents",
+      "workflow automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/ramain",
+    "founders": [
+      {
+        "name": "Shourya Vir Jain",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "McKinsey & Company"
+        ],
+        "source": "https://www.ycombinator.com/companies/ramain"
+      },
+      {
+        "name": "Vansh Ramani",
+        "role": "Founder & CTO",
+        "college": [
+          "IIT Delhi"
+        ],
+        "companies": [],
+        "source": "https://www.ycombinator.com/companies/ramain"
+      }
+    ],
+    "hiring": "https://www.ycombinator.com/companies/ramain#jobs"
+  },
+  {
+    "id": "coupl",
+    "name": "Coupl",
+    "website": "https://coupl.money",
+    "city": "Mumbai",
+    "stage": "YC Summer 2022",
+    "sector": "Fintech",
+    "description": "Offers shared accounts and payments for households in India.",
+    "why": "Explore joint-account permissions and household payment workflows.",
+    "topics": [
+      "payments",
+      "business banking"
+    ],
+    "source": "https://www.ycombinator.com/companies/coupl",
+    "founders": [
+      {
+        "name": "Kushagra Manglik",
+        "role": "Founder & CEO",
+        "college": [
+          "IIT Kanpur"
+        ],
+        "companies": [
+          "IBM"
+        ],
+        "source": "https://www.ycombinator.com/companies/coupl"
+      }
+    ]
+  }
+]
