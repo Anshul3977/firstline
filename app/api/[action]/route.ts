@@ -24,14 +24,21 @@ export async function POST(request: Request, { params }: { params: Promise<{ act
         if (file.size > 3_800_000) return error("Use a PDF under 3.8 MB or paste the text.", 413);
         const bytes = new Uint8Array(await file.arrayBuffer());
         if (new TextDecoder().decode(bytes.slice(0, 5)) !== "%PDF-") return error("Choose a PDF file or paste the CV text.");
-        const { PDFParse } = await import("pdf-parse");
-        const parser = new PDFParse({ data: bytes });
+        const { getResolvedPDFJS } = await import("unpdf");
+        const { getDocument, VerbosityLevel } = await getResolvedPDFJS();
+        const loadingTask = getDocument({ data: bytes, useSystemFonts: true, verbosity: VerbosityLevel.ERRORS });
         try {
-          const info = await parser.getText({ first: 12 });
-          text = info.pages.map(page => page.text).join("\n").trim();
+          const pdf = await loadingTask.promise;
+          const pages: string[] = [];
+          for (let number = 1; number <= Math.min(12, pdf.numPages); number++) {
+            const page = await pdf.getPage(number);
+            const { items } = await page.getTextContent();
+            pages.push(items.map(item => "str" in item ? item.str + (item.hasEOL ? "\n" : "") : "").join(""));
+          }
+          text = pages.join("\n").trim();
           if (!text) return error("This PDF has no selectable text. Paste the CV text instead.", 422);
         } catch { return error("This PDF could not be read. Paste the CV text instead.", 422); }
-        finally { await parser.destroy(); }
+        finally { await loadingTask.destroy(); }
       }
       text = text.slice(0, 30_000);
       const answers = Object.fromEntries(["name", "city", "college", "interests", "roles"].map(key => [key, String(form.get(key) ?? "").trim().slice(0, 800)]));
@@ -83,5 +90,15 @@ export async function POST(request: Request, { params }: { params: Promise<{ act
       return respond({ status: "sent (test)", mode: target.mode, at: new Date().toISOString() });
     }
     return error("Unknown endpoint.", 404);
-  } catch { return error("The request could not be processed. Check the input and try again."); }
+  } catch (cause) {
+    // Error messages and custom properties can contain excerpts from the request.
+    const failure = cause instanceof Error ? cause as NodeJS.ErrnoException : undefined;
+    const underlying = failure?.cause instanceof Error ? failure.cause as NodeJS.ErrnoException : undefined;
+    console.error("API request failed", {
+      name: failure?.name,
+      code: underlying?.code ?? failure?.code,
+      stack: failure?.stack?.slice(Error.prototype.toString.call(failure).length),
+    });
+    return error("The request could not be processed. Check the input and try again.");
+  }
 }
