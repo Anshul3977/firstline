@@ -12,7 +12,7 @@ const isoDate = (date = new Date()) => [date.getFullYear(), String(date.getMonth
 function defaultFollow() { const date = new Date(); date.setDate(date.getDate() + 7); return isoDate(date); }
 const initials = (name: string) => name.split(" ").slice(0, 2).map(word => word[0]).join("");
 const blank = { name: "", city: "", college: "", interests: "", roles: "" };
-type Mx = { domain: string; mx: string; candidates: string[]; confidence: string; status: string };
+type Mx = { domain: string; candidates: string[]; detail: string; status: string };
 type Saved = { facts: Facts; reviewed?: boolean; confirmed: boolean; outreach: Outreach[] };
 const initial: Saved = { facts: emptyFacts, confirmed: false, outreach: [] };
 
@@ -230,7 +230,7 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
               <h2>{match.person.name}</h2><p className="person-role">{match.person.role} · {match.company.name}</p>
               <p className="place"><MapPin size={14}/>{match.company.city} · {match.company.sector}</p>
               <div className="connection"><Label>CONNECTION</Label><p>{match.signals.length ? match.signals.slice(0, 2).map(signal => signal.label + " · " + signal.values[0]).join(" / ") : "No overlap in the available facts."}</p></div>
-              <div className="card-actions"><button className="secondary" onClick={() => { setMx(undefined); setProfile(match); }}>View profile <ArrowUpRight size={15}/></button><button className="primary compact" disabled={!!busy} onClick={() => openDraft(match)}>Draft <ArrowRight size={15}/></button></div>
+              <div className="card-actions"><button className="secondary" disabled={!!busy} onClick={() => { setMx(undefined); setProfile(match); }}>View profile <ArrowUpRight size={15}/></button><button className="primary compact" disabled={!!busy} onClick={() => openDraft(match)}>Draft <ArrowRight size={15}/></button></div>
             </article>)}
           </div>
           {!filtered.length && <div className="card empty"><p>No founders match these filters.</p><button className="secondary" onClick={() => setFilters({ sector: "", city: "", fundingStage: "", stage: "" })}>Clear filters</button></div>}
@@ -277,7 +277,7 @@ export default function Workspace({ startupCount, founderCount, smtp }: { startu
         <h3>{profile.company.name}</h3><p className="muted">{profile.company.city} · {profile.company.sector} · {profile.company.stage}</p><p>{profile.company.description}</p>{profile.company.fundingSource && <p><a href={profile.company.fundingSource} target="_blank" rel="noreferrer">{profile.company.funding} <ArrowUpRight size={13} className="inline"/></a></p>}<p><strong>Why work here</strong> · {profile.company.why}</p>
         <h3>Match score · {profile.score}</h3>{profile.signals.length ? <ul>{profile.signals.map(signal => <li key={signal.label}><a target="_blank" rel="noreferrer" href={signal.source}>+{signal.points} {signal.label} · {signal.values.join(", ")}</a></li>)}</ul> : <p className="muted">No overlap in the available facts.</p>}
         <div className="source-links"><a href={profile.company.website} target="_blank" rel="noreferrer">Company website <ArrowUpRight size={14}/></a><a href={profile.person.source} target="_blank" rel="noreferrer">YC company and founder profile <ArrowUpRight size={14}/></a>{profile.company.locationSource && <a href={profile.company.locationSource} target="_blank" rel="noreferrer">India location source <ArrowUpRight size={14}/></a>}</div>
-        <div className="mx-box"><h3>Email pattern candidates</h3><p className="muted">Domain DNS indicates whether a mail server is configured. Every mailbox guess is unverified.</p>{mx && <><p><strong>{mx.status}</strong> · {mx.confidence} · MX {mx.mx}</p><ul>{mx.candidates.map(candidate => <li key={candidate}><code>{candidate}</code></li>)}</ul></>}<button className="secondary" disabled={!!busy} onClick={() => checkMx(profile)}>{busy === "Checking DNS" ? "Checking DNS…" : "Generate patterns and check MX"}</button></div>
+        <div className="mx-box"><h3>Email pattern candidates</h3><p className="muted">The DNS check looks for MX records on the company domain. Every mailbox guess is unverified.</p>{mx && <><p><strong>{mx.status}</strong> · {mx.detail}</p><ul>{mx.candidates.map(candidate => <li key={candidate}><code>{candidate}</code></li>)}</ul></>}<button className="secondary" disabled={!!busy} onClick={() => checkMx(profile)}>{busy === "Checking DNS" ? "Checking DNS…" : "Generate patterns and check MX"}</button></div>
         {failure && <p className="inline-error" role="alert">{failure}</p>}
         <button className="primary full" disabled={!!busy} onClick={() => openDraft(profile)}>{busy === "Writing draft" ? "Writing draft…" : "Open email draft"}<ArrowRight size={17}/></button>
       </>}

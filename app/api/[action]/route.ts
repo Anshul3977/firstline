@@ -56,7 +56,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ act
         const code = (cause as NodeJS.ErrnoException).code;
         mx = code === "ENODATA" || code === "ENOTFOUND" ? "missing" : "unknown";
       }
-      return respond({ domain, mx, candidates: patterns(match.person.name, domain), confidence: mx === "present" ? "Low · domain accepts mail" : "Very low · mail domain unconfirmed", status: "Unverified" });
+      return respond({ domain, mx, candidates: patterns(match.person.name, domain), detail: { present: "Mail exchanger found", missing: "No usable MX record found", unknown: "DNS lookup inconclusive" }[mx], status: "Unverified" });
     }
     if (action === "test-send") {
       if (typeof body.subject !== "string" || !body.subject.trim() || body.subject.length > 250 || /[\r\n]/.test(body.subject) ||
