@@ -1,0 +1,9 @@
+# Directory sourcing
+
+The corpus is [data/startups.json](../data/startups.json). I reviewed the public [YC India directory](https://www.ycombinator.com/companies/location/india), opened individual company entries, and transcribed factual fields into a curated list. I used company websites, newsroom pages and hiring pages to supplement selected evidence. This is a manually curated snapshot from December 2026, with no scraping job, no LinkedIn extraction and no mailbox data.
+
+I chose companies with a credible Indian operating location and a product that could expose a 2026 CS graduate to backend systems, data, infrastructure or applied ML. I looked at product scope, engineering problems and sector and city variety. YC companies and Bengaluru dominate the snapshot because they had accessible and comparable profiles. The why-work-here note is my reading of what could be interesting about the product, with no promise of a particular role or workload.
+
+`source` supports the company fields and product-topic tags, which summarize public product scope. `locationSource` overrides the source for city when the India directory is clearer. Each founder has a source for name, role, institutions attended and named prior organizations. Blank arrays represent missing information. Prior organizations may include companies founded or joined as an intern. `stage` is the public YC cohort. `fundingStage`, `funding` and `fundingSource` carry a separately sourced round when captured. Company funding may have changed. `hiring` links to a public jobs page that showed postings when reviewed. Postings may close or have seniority and location requirements.
+
+To maintain the list, revisit the linked company and founder sources, check for changes to titles, location, domains and job postings, then run `npm test`. Prefer an official website or first-party directory profile for a new fact, and leave details blank when coverage is thin.
