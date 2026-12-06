@@ -1,7 +1,7 @@
 # Firstline
 
 **Live demo:** https://firstline-self.vercel.app (dry-run only, no accounts or keys)  
-**Methodology doc:** https://docs.google.com/document/d/1elyA4Z1uTftXVunoRDAHpXaIne6gsi11ar0Bkab62jE (same text as [METHODOLOGY.md](METHODOLOGY.md))
+**Methodology doc:** https://docs.google.com/document/d/1elyA4Z1uTftXVunoRDAHpXaIne6gsi11ar0Bkab62jE (a copy is in [METHODOLOGY.md](METHODOLOGY.md))
 
 A startup outreach workspace for a CS student or graduate in India. Review CV facts, rank 81 founders at 40 startups, inspect the sources, edit a grounded email, log a self-test and track follow-ups. The default runs without keys or a database.
 
